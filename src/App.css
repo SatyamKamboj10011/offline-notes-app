@@ -1,0 +1,133 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+.app-wrapper {
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.app-header h1 {
+  color: white;
+  font-size: 2.5rem;
+  font-weight: 700;
+  text-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+.app-header p {
+  color: rgba(255,255,255,0.8);
+  margin-top: 8px;
+  font-size: 1rem;
+}
+
+.add-note-container {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  margin-bottom: 24px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+}
+
+.add-note-container h2 {
+  color: #764ba2;
+  font-size: 1.3rem;
+  margin-bottom: 16px;
+}
+
+.note-input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s;
+  margin-bottom: 14px;
+  color: #333;
+}
+
+.note-input:focus {
+  border-color: #764ba2;
+}
+
+.save-btn {
+  width: 100%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.3s;
+}
+
+.save-btn:hover {
+  opacity: 0.9;
+}
+
+.notes-container {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+}
+
+.notes-container h2 {
+  color: #764ba2;
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+}
+
+.notes-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.note-item {
+  background: linear-gradient(135deg, #f8f4ff 0%, #f0f4ff 100%);
+  border-left: 4px solid #764ba2;
+  border-radius: 12px;
+  padding: 16px;
+  transition: transform 0.2s;
+}
+
+.note-item:hover {
+  transform: translateX(4px);
+}
+
+.note-text {
+  font-size: 1rem;
+  color: #1e293b;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.note-date {
+  font-size: 0.75rem;
+  color: #94a3b8;
+}
+
+.empty-msg {
+  text-align: center;
+  color: #94a3b8;
+  padding: 30px;
+  font-size: 1rem;
+}
